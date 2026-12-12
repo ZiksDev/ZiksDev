@@ -1,89 +1,108 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0d0d0d,50:1a1a1a,100:0d0d0d&fontColor=ffffff&text=ZiksDev&fontSize=48&fontAlignY=42&fontAlign=50&desc=Full-Stack%20Developer%20%C2%B7%20Filmmaker%20%C2%B7%20Creative%20Technologist&descSize=12&descAlign=50&descAlignY=62&section=header&animation=fadeIn"/>
+<a href="https://github.com/ZiksDev">
+  <img src="./assets/title.svg" width="100%" alt="ZiksDev — Zakaria · Full-stack developer · Filmmaker · Creative technologist"/>
+</a>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=12&duration=3500&pause=1000&color=666666&center=true&vCenter=true&width=480&height=28&lines=Building+scalable+backend+systems;Exploring+cinematic+storytelling;Clarity+%E2%80%94+Simplicity+%E2%80%94+Purpose" />
-</div>
+<p align="center">
+  <sub>
+    <a href="#scene-01--fade-in"><b>▶&nbsp;PLAY</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#scene-02--now-showing">NOW&nbsp;SHOWING</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#scene-03--the-cast">THE&nbsp;CAST</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#scene-04--call-sheet">CALL&nbsp;SHEET</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#-end-credits">CREDITS</a>
+  </sub>
+</p>
 
 <br/>
 
+### `SCENE 01` — Fade In
+
+```text
+                                                        FADE IN:
+
+INT. A QUIET ROOM, LIT ONLY BY A MONITOR — NIGHT
+
+ZAKARIA, a developer who never keeps a camera far away, leans
+into the glow. Two windows: a terminal on the left, a video
+timeline on the right.
+
+                            ZAKARIA
+                  (to no one in particular)
+          I build structured, scalable web systems.
+          And when the code compiles, I tell human
+          stories on film.
+
+Keys clatter. A backend comes to life, one route at a time.
+
+                        ZAKARIA (CONT'D)
+          These days it's backend and full-stack
+          work. Real apps for real people. And
+          going deeper into system design.
+
+A glance at the timeline. A half-cut documentary is waiting.
+
+                                                        CUT TO:
 ```
-  whoami      Zakaria — developer building structured, scalable web systems.
-              Alongside code, I explore film as a way to tell human stories.
-
-  focus  →    Backend & Full-Stack Development
-  building →  Real-world web applications
-  studying →  Advanced system design & architecture
-  beyond  →   Cinematic storytelling & documentaries
-```
 
 <br/>
 
----
+### `SCENE 02` — Now Showing
 
-### Stack
+<p align="center">
+  <a href="https://github.com/ZiksDev/Mouldwa"><img src="./assets/poster-mouldwa.svg" width="24%" alt="Mouldwa: pharmacy and medication stock management. PHP, MySQL, Docker."/></a>
+  <a href="https://github.com/ZiksDev/songify"><img src="./assets/poster-songify.svg" width="24%" alt="Songify: a new random song every day. JavaScript, HTML, CSS."/></a>
+  <img src="./assets/poster-hotel.svg" width="24%" alt="Check-In: hotel reservation system with auth and booking logic. PHP, MySQL, Docker, REST."/>
+  <img src="./assets/poster-hive.svg" width="24%" alt="The Hive: community knowledge sharing. Coming soon."/>
+</p>
+
+<details>
+<summary><sub><b>READ THE SYNOPSES</b></sub></summary>
+<br/>
+
+| | Feature | Synopsis | Starring |
+|:-:|:--|:--|:--|
+| 🟢 | **[Mouldwa](https://github.com/ZiksDev/Mouldwa)** | Pharmacy network platform: medication stock, pharmacist accounts, requests and dashboards, on a hand-rolled PHP MVC core. | PHP · MySQL · Docker |
+| 🟣 | **[Songify](https://github.com/ZiksDev/songify)** | Gives you a new random song every day. Small, fast and fun. | JavaScript · HTML · CSS |
+| 🟡 | **Check-In** | Hotel reservation system with authentication, booking logic and full reservation management, built from the ground up. | PHP · MySQL · Docker · REST |
+| 🍯 | **The Hive** | A community knowledge-sharing platform: collaborative, structured, purposeful. *In development.* | — |
+
+</details>
 
 <br/>
 
-<div align="center">
+### `SCENE 03` — The Cast
 
-| Languages | Frontend | Backend | Database | DevOps & Tools |
-|:---------:|:--------:|:-------:|:--------:|:--------------:|
-| ![HTML](https://img.shields.io/badge/HTML-1a1a1a?style=flat-square&logo=html5&logoColor=E34F26) ![CSS](https://img.shields.io/badge/CSS-1a1a1a?style=flat-square&logo=css3&logoColor=1572B6) ![JavaScript](https://img.shields.io/badge/JavaScript-1a1a1a?style=flat-square&logo=javascript&logoColor=F7DF1E) ![PHP](https://img.shields.io/badge/PHP-1a1a1a?style=flat-square&logo=php&logoColor=777BB4) ![Java](https://img.shields.io/badge/Java-1a1a1a?style=flat-square&logo=openjdk&logoColor=ED8B00) | ![Bootstrap](https://img.shields.io/badge/Bootstrap-1a1a1a?style=flat-square&logo=bootstrap&logoColor=7952B3) ![React](https://img.shields.io/badge/React-1a1a1a?style=flat-square&logo=react&logoColor=61DAFB) ![Axios](https://img.shields.io/badge/Axios-1a1a1a?style=flat-square&logo=axios&logoColor=5A29E4) | ![Laravel](https://img.shields.io/badge/Laravel-1a1a1a?style=flat-square&logo=laravel&logoColor=FF2D20) ![REST API](https://img.shields.io/badge/API-1a1a1a?style=flat-square&logo=fastapi&logoColor=00C7B7) | ![MySQL](https://img.shields.io/badge/MySQL-1a1a1a?style=flat-square&logo=mysql&logoColor=4479A1) | ![Git](https://img.shields.io/badge/Git-1a1a1a?style=flat-square&logo=git&logoColor=F05032) ![Docker](https://img.shields.io/badge/Docker-1a1a1a?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-1a1a1a?style=flat-square&logo=linux&logoColor=FCC624) ![VS Code](https://img.shields.io/badge/VSCode-1a1a1a?style=flat-square&logo=visualstudiocode&logoColor=007ACC) ![Postman](https://img.shields.io/badge/Postman-1a1a1a?style=flat-square&logo=postman&logoColor=FF6C37) ![Maven](https://img.shields.io/badge/Maven-1a1a1a?style=flat-square&logo=apachemaven&logoColor=C71A36) |
-
-</div>
+<p align="center">
+  <img src="./assets/cast.svg" width="100%" alt="Cast: Laravel, PHP, Java and Maven, React, JavaScript, Axios and REST APIs, MySQL, Docker, Git, Linux, Postman, HTML, CSS and Bootstrap."/>
+</p>
 
 <br/>
 
----
+### `SCENE 04` — Call Sheet
 
-### Projects
-
-<br/>
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <sup>01</sup><br/>
-      <strong>Hotel Reservation System</strong><br/><br/>
-      <sub>Authentication, booking logic, and full reservation management built from the ground up.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/PHP-1a1a1a?style=flat-square&logo=php&logoColor=777BB4"/>
-      <img src="https://img.shields.io/badge/MySQL-1a1a1a?style=flat-square&logo=mysql&logoColor=4479A1"/>
-      <img src="https://img.shields.io/badge/Docker-1a1a1a?style=flat-square&logo=docker&logoColor=2496ED"/>
-      <img src="https://img.shields.io/badge/API-1a1a1a?style=flat-square"/>
-    </td>
-    <td width="33%" valign="top">
-      <sup>02</sup><br/>
-      <strong>Movie Platform</strong><br/><br/>
-      <sub>Dynamic UI with user login, responsive design, and API calls using Axios.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/JavaScript-1a1a1a?style=flat-square&logo=javascript&logoColor=F7DF1E"/>
-      <img src="https://img.shields.io/badge/React-1a1a1a?style=flat-square&logo=react&logoColor=61DAFB"/>
-      <img src="https://img.shields.io/badge/Bootstrap-1a1a1a?style=flat-square&logo=bootstrap&logoColor=7952B3"/>
-    </td>
-    <td width="33%" valign="top">
-      <sup>03</sup><br/>
-      <strong>The Hive</strong> <sup><sub>concept</sub></sup><br/><br/>
-      <sub>Community-based knowledge sharing — collaborative, structured, and purposeful.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/In%20Progress-1a1a1a?style=flat-square&logoColor=white"/>
-    </td>
-  </tr>
-</table>
+| | Status | Production |
+|:-:|:--|:--|
+| 🎬 | **Rolling** | Backend & full-stack web applications |
+| 📐 | **Pre-production** | Advanced system design & architecture |
+| 🎥 | **On location** | Cinematic storytelling & documentaries |
+| ☕ | **Craft services** | Always open |
 
 <br/>
 
----
+> **Director's note**
+> *"I focus on clarity, simplicity, and purpose,
+> whether writing code or telling a story."*
 
 <br/>
 
-<div align="center">
-  <sub><i>"I focus on clarity, simplicity, and purpose —<br/>whether writing code or telling a story."</i></sub>
+### 🎞 End Credits
 
-  <br/><br/>
+<p align="center">
+  <img src="./assets/credits.svg" width="100%" alt="End credits: directed by Zakaria. To be continued in the next commit."/>
+</p>
 
-  <a href="mailto:zakariaamor.za@gmail.com">
-    <img src="https://img.shields.io/badge/zakariaamor.za%40gmail.com-1a1a1a?style=flat-square&logo=gmail&logoColor=EA4335"/>
-  </a>
-</div>
+<p align="center">
+  <a href="mailto:zakariaamor.za@gmail.com"><img src="https://img.shields.io/badge/Send_a_script-0a0a0a?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
+  <a href="https://github.com/ZiksDev?tab=repositories"><img src="https://img.shields.io/badge/Full_filmography-0a0a0a?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
+</p>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=80&color=0:0d0d0d,100:1a1a1a&section=footer"/>
+<p align="center"><sub><code>FIN.</code></sub></p>

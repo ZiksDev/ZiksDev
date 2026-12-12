@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="346" viewBox="0 0 900 346" role="img" aria-label="Cast: Laravel, PHP, Java · Maven, React, JavaScript, Axios · REST APIs, MySQL, Docker, Git, Linux, Postman, HTML · CSS · Bootstrap">
+<style>.s{font-family:Georgia,'Times New Roman',serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+.r{opacity:0;animation:in .7s ease forwards}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}</style>
+<rect width="900" height="346" rx="10" fill="#0d0d0d"/><rect x=".5" y=".5" width="899" height="345" rx="10" fill="none" stroke="#262626"/>
+<text class="m" x="450.0" y="46" text-anchor="middle" font-size="11" letter-spacing="8" fill="#e8b04b">— IN ORDER OF APPEARANCE —</text>
+<line x1="450" x2="450" y1="78" y2="316" stroke="#1f1f1f"/>
+<g class="r" style="animation-delay:0.15s">
+<text class="m" x="56" y="100" font-size="12" letter-spacing="2" fill="#8c8c8c">THE ARCHITECT</text>
+<line x1="185" x2="246" y1="96" y2="96" stroke="#3a3a3a" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="1.6"/>
+<circle cx="258" cy="95.5" r="3.5" fill="#FF2D20"/>
+<text class="s" x="272" y="100" font-size="17" fill="#eeeeee">Laravel</text></g><g class="r" style="animation-delay:0.27s">
+<text class="m" x="56" y="138" font-size="12" letter-spacing="2" fill="#8c8c8c">THE WORKHORSE</text>
+<line x1="185" x2="246" y1="134" y2="134" stroke="#3a3a3a" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="1.6"/>
+<circle cx="258" cy="133.5" r="3.5" fill="#777BB4"/>
+<text class="s" x="272" y="138" font-size="17" fill="#eeeeee">PHP</text></g><g class="r" style="animation-delay:0.39s">
+<text class="m" x="56" y="176" font-size="12" letter-spacing="2" fill="#8c8c8c">THE VETERAN</text>
+<line x1="166" x2="246" y1="172" y2="172" stroke="#3a3a3a" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="1.6"/>
+<circle cx="258" cy="171.5" r="3.5" fill="#ED8B00"/>
+<text class="s" x="272" y="176" font-size="17" fill="#eeeeee">Java · Maven</text></g><g class="r" style="animation-delay:0.51s">
+<text class="m" x="56" y="214" font-size="12" letter-spacing="2" fill="#8c8c8c">THE HEADLINER</text>
+<line x1="185" x2="246" y1="210" y2="210" stroke="#3a3a3a" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="1.6"/>
+<circle cx="258" cy="209.5" r="3.5" fill="#61DAFB"/>
+<text class="s" x="272" y="214" font-size="17" fill="#eeeeee">React</text></g><g class="r" style="animation-delay:0.63s">
+<text class="m" x="56" y="252" font-size="12" letter-spacing="2" fill="#8c8c8c">THE SCRIPT</text>
+<line x1="157" x2="246" y1="248" y2="248" stroke="#3a3a3a" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="1.6"/>
+<circle cx="258" cy="247.5" r="3.5" fill="#F7DF1E"/>
+<text class="s" x="272" y="252" font-size="17" fill="#eeeeee">JavaScript</text></g><g class="r" style="animation-delay:0.75s">
+<text class="m" x="56" y="290" font-size="12" letter-spacing="2" fill="#8c8c8c">THE MESSENGER</text>
+<line x1="185" x2="246" y1="286" y2="286" stroke="#3a3a3a" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="1.6"/>
+<circle cx="258" cy="285.5" r="3.5" fill="#5A29E4"/>
+<text class="s" x="272" y="290" font-size="17" fill="#eeeeee">Axios · REST APIs</text></g><g class="r" style="animation-delay:0.87s">
+<text class="m" x="476" y="100" font-size="12" letter-spacing="2" fill="#8c8c8c">THE MEMORY</text>
+<line x1="577" x2="666" y1="96" y2="96" stroke="#3a3a3a" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="1.6"/>
+<circle cx="678" cy="95.5" r="3.5" fill="#4479A1"/>
+<text class="s" x="692" y="100" font-size="17" fill="#eeeeee">MySQL</text></g><g class="r" style="animation-delay:0.99s">
+<text class="m" x="476" y="138" font-size="12" letter-spacing="2" fill="#8c8c8c">THE STAGEHAND</text>
+<line x1="605" x2="666" y1="134" y2="134" stroke="#3a3a3a" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="1.6"/>
+<circle cx="678" cy="133.5" r="3.5" fill="#2496ED"/>
+<text class="s" x="692" y="138" font-size="17" fill="#eeeeee">Docker</text></g><g class="r" style="animation-delay:1.11s">
+<text class="m" x="476" y="176" font-size="12" letter-spacing="2" fill="#8c8c8c">THE TIME MACHINE</text>
+<line x1="633" x2="666" y1="172" y2="172" stroke="#3a3a3a" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="1.6"/>
+<circle cx="678" cy="171.5" r="3.5" fill="#F05032"/>
+<text class="s" x="692" y="176" font-size="17" fill="#eeeeee">Git</text></g><g class="r" style="animation-delay:1.23s">
+<text class="m" x="476" y="214" font-size="12" letter-spacing="2" fill="#8c8c8c">THE SET</text>
+<line x1="549" x2="666" y1="210" y2="210" stroke="#3a3a3a" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="1.6"/>
+<circle cx="678" cy="209.5" r="3.5" fill="#FCC624"/>
+<text class="s" x="692" y="214" font-size="17" fill="#eeeeee">Linux</text></g><g class="r" style="animation-delay:1.35s">
+<text class="m" x="476" y="252" font-size="12" letter-spacing="2" fill="#8c8c8c">THE STUNT DOUBLE</text>
+<line x1="633" x2="666" y1="248" y2="248" stroke="#3a3a3a" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="1.6"/>
+<circle cx="678" cy="247.5" r="3.5" fill="#FF6C37"/>
+<text class="s" x="692" y="252" font-size="17" fill="#eeeeee">Postman</text></g><g class="r" style="animation-delay:1.47s">
+<text class="m" x="476" y="290" font-size="12" letter-spacing="2" fill="#8c8c8c">WARDROBE</text>
+<line x1="558" x2="666" y1="286" y2="286" stroke="#3a3a3a" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="1.6"/>
+<circle cx="678" cy="285.5" r="3.5" fill="#7952B3"/>
+<text class="s" x="692" y="290" font-size="17" fill="#eeeeee">HTML · CSS · Bootstrap</text></g>
+</svg>
